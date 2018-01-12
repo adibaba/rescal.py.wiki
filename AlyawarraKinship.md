@@ -43,3 +43,16 @@ http://web.mit.edu/cocosci/Papers/Kemp-etal-AAAI06.pdf
          datass    double                    [4 104]
        features    double                    [104 14]
 ```
+
+## Export dataset to CSV file
+
+```
+% FreeMat v4.0
+data = load('-mat', 'alyawarradata.mat')
+entries = size(data.Rs[3])
+for(i=1:entries);
+filename = [num2str(i) '.csv'];
+integers = int8(data.Rs(:,:,i));
+csvwrite(filename, integers);
+end;
+```
