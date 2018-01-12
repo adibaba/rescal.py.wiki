@@ -1,0 +1,45 @@
+# Alyawarra kinship dataset
+
+## Dataset in papers
+
+In the paper
+
+> Maximilian Nickel, Volker Tresp, Hans-Peter-Kriegel,
+> "A Three-Way Model for Collective Learning on Multi-Relational Data",
+> Proceedings of the 28th International Conference on Machine Learning (ICML'11), 809--816, ACM, Bellevue, WA, USA, 2011
+http://www.icml-2011.org/papers/438_icmlpaper.pdf
+
+the authors stated to use the datasets of this paper:
+
+> Kemp, C., Tenenbaum, J. B, Griffiths, T. L, Yamada, T., and Ueda,
+> N. Learning systems of concepts with an infinite relational model.
+> In Proceedings of the National Conference on Artificial Intelligence, volume 21, pp. 381, 2006
+http://web.mit.edu/cocosci/Papers/Kemp-etal-AAAI06.pdf
+
+## Dataset file
+
+* https://github.com/mnick/rescal.py/blob/master/data/alyawarradata.mat
+* https://github.com/adibaba/rescal.py/blob/master/data/alyawarradata.mat
+
+## Dataset structure
+
+```
+ FreeMat v4.0
+ Copyright (c) 2002-2008 by Samit Basu
+ Licensed under the GNU Public License (GPL)
+ Type <help license> to find out more
+      <helpwin> for online help
+      <pathtool> to set or change your path
+ Use <dbauto on/off> to control stop-on-error behavior
+ Use ctrl-b to stop execution of a function/script
+ Use <rootpath gui> to set/change where the FreeMat toolbox is installed
+--> cd /tmp
+--> load alyawarradata.mat
+--> who
+  Variable Name       Type   Flags             Size
+             Rs   logical                    [104 104 26]
+            ans    double                    [0 0]
+           atts    double                    [1 104]
+         datass    double                    [4 104]
+       features    double                    [104 14]
+```
