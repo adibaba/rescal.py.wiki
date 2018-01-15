@@ -10,3 +10,11 @@
 
 * Already included in Ubuntu (https://wiki.ubuntuusers.de/Python/)
 * Installation of packages: `sudo apt-get install python-scipy`
+
+## Matrix information
+
+```
+import numpy as np
+print(len(X)) # 26
+np.savetxt('23.txt', X[23].toarray())
+```
