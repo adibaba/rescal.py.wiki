@@ -18,3 +18,7 @@ import numpy as np
 print(len(X)) # 26
 np.savetxt('23.txt', X[23].toarray())
 ```
+
+```
+np.savetxt("A-init.txt", A, delimiter=",")
+```
