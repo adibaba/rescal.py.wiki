@@ -2,18 +2,18 @@
 
 * [NumPy](https://docs.scipy.org/doc/numpy/reference/index.html) ([Website](http://www.numpy.org/)) is the fundamental package for scientific computing with Python.
     * numpy.**array** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.array.html)) Create an array.
-    * numpy.**dot** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.dot.html)) Dot product of two arrays. Specifically,
+    * numpy.**dot** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.dot.html)) [Dot product](https://en.wikipedia.org/wiki/Dot_product) of two arrays. Specifically,
     * numpy.**eye** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.eye.html)) Return a 2-D array with ones on the diagonal and zeros elsewhere.
-    * numpy.**kron** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.kron.html)) Kronecker product of two arrays.
+    * numpy.**kron** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.kron.html)) [Kronecker product](https://en.wikipedia.org/wiki/Kronecker_product) of two arrays.
     * numpy.**prod** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.prod.html)) Return the product of array elements over a given axis.
     * numpy.**zeros** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.zeros.html)) Return a new array of given shape and type, filled with zeros.
-  * numpy.linalg.**inv** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.inv.html)) Compute the (multiplicative) inverse of a matrix.
+  * numpy.linalg.**inv** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.inv.html)) Compute the [(multiplicative) inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse) of a matrix.
   * numpy.linalg.**norm** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.norm.html)) Matrix or vector norm.
-  * numpy.linalg.**solve** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.solve.html)) Solve a linear matrix equation, or system of linear scalar equations.
-  * numpy.linalg.**svd** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.svd.html)) Singular Value Decomposition. ([Singulärwertzerlegung](https://de.wikipedia.org/wiki/Singul%C3%A4rwertzerlegung))
+  * numpy.linalg.**solve** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.solve.html)) [Solve](https://en.wikipedia.org/wiki/System_of_linear_equations#Solution_set) a linear matrix equation, or system of linear scalar equations.
+  * numpy.linalg.**svd** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.svd.html)) [Singular Value Decomposition](https://en.wikipedia.org/wiki/Singular-value_decomposition).
   * numpy.random.**rand** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.rand.html)) Random values in a given shape.
 * [SciPy](https://docs.scipy.org/doc/scipy/reference/) is open-source software for mathematics, science, and engineering.
-  * scipy.sparse.**csr_matrix** ([ref](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html)) Compressed Sparse Row matrix
+  * scipy.sparse.**csr_matrix** ([ref](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html)) Compressed [Sparse Row matrix](https://en.wikipedia.org/wiki/Sparse_matrix)
   * scipy.sparse.csr_matrix.**shape** ([ref](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.shape.html)) Get shape of a matrix.
   * scipy.sparse.**issparse** ([ref](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.issparse.html)) Is x of a sparse matrix type?
   * scipy.sparse.linalg.**eigsh** ([ref](https://docs.scipy.org/doc/scipy/reference/generated/generated/scipy.sparse.linalg.eigsh.html)) Find k eigenvalues and eigenvectors of the real symmetric square matrix or complex hermitian matrix A.
