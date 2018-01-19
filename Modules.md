@@ -10,7 +10,7 @@
   * numpy.linalg.**inv** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.inv.html)) Compute the (multiplicative) inverse of a matrix.
   * numpy.linalg.**norm** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.norm.html)) Matrix or vector norm.
   * numpy.linalg.**solve** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.solve.html)) Solve a linear matrix equation, or system of linear scalar equations.
-  * numpy.linalg.**svd** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.svd.html)) Singular Value Decomposition.
+  * numpy.linalg.**svd** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linalg.svd.html)) Singular Value Decomposition. ([Singulärwertzerlegung](https://de.wikipedia.org/wiki/Singul%C3%A4rwertzerlegung))
   * numpy.random.**rand** ([ref](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.rand.html)) Random values in a given shape.
 * [SciPy](https://docs.scipy.org/doc/scipy/reference/) is open-source software for mathematics, science, and engineering.
   * scipy.sparse.**csr_matrix** ([ref](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html)) Compressed Sparse Row matrix
