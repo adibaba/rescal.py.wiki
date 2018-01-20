@@ -23,9 +23,8 @@
   * **kwargs** ([faq](https://docs.python.org/2/faq/programming.html#how-can-i-pass-optional-or-keyword-parameters-from-one-function-to-another)) How can I pass optional or keyword parameters from one function to another?
 
 
-### Example: numpy.linalg.svd
 
-[math source](http://people.revoledu.com/kardi/tutorial/LinearAlgebra/SVD.html)
+### Example: numpy.linalg.svd
 
 ```
     A = np.array([[2.0,-2,1],[5,1,4]])
@@ -48,4 +47,26 @@ U:  [[-0.30924417 -0.95098267]
 S:  [ 6.77511666  2.25782954]
 Vt:  [[-0.79310837 -0.04907581 -0.60710023]
  [-0.15756038  0.97935184  0.12666767]]
+```
+[math source](http://people.revoledu.com/kardi/tutorial/LinearAlgebra/SVD.html)
+
+
+
+### Example: numpy.kron
+
+```
+    S = np.array([3.0,5,7])
+    print('type(S): ', type(S))
+    print('S.shape: ', S.shape)
+    print('S.dtype: ', S.dtype)
+    print('S: ', S)
+    Shat = kron(S, S)
+    print('Shat: ', Shat)
+    quit()
+
+type(S):  <class 'numpy.ndarray'>
+S.shape:  (3,)
+S.dtype:  float64
+S:  [ 3.  5.  7.]
+Shat:  [  9.  15.  21.  15.  25.  35.  21.  35.  49.]
 ```
