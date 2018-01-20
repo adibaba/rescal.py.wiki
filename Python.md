@@ -9,7 +9,8 @@
 ## Linux / Debian / Ubuntu
 
 * Already included in Ubuntu (https://wiki.ubuntuusers.de/Python/)
-* Installation of packages: `sudo apt-get install python-scipy`
+* Installation of Python 3 packages: `sudo apt-get install python3-scipy`
+* Installation of Python 2 packages: `sudo apt-get install python-scipy`
 
 ## Matrix information
 
