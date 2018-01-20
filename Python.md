@@ -23,3 +23,20 @@ np.savetxt('23.txt', X[23].toarray())
 ```
 np.savetxt("A-init.txt", A, delimiter=",")
 ```
+
+Matrix A in _updateR:
+```
+    print(len(A))
+    print(type(A))
+    print(A.ndim)
+    print(A.shape)
+    print(A.size)
+    print(A.dtype)
+
+104
+<class 'numpy.ndarray'>
+2
+(104, 100)
+10400
+float64
+```
