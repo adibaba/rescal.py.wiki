@@ -22,3 +22,30 @@
 * [Python](https://docs.python.org/2/)
   * **kwargs** ([faq](https://docs.python.org/2/faq/programming.html#how-can-i-pass-optional-or-keyword-parameters-from-one-function-to-another)) How can I pass optional or keyword parameters from one function to another?
 
+
+### Example: numpy.linalg.svd
+
+[math source](http://people.revoledu.com/kardi/tutorial/LinearAlgebra/SVD.html)
+
+```
+    A = np.array([[2.0,-2,1],[5,1,4]])
+    U, S, Vt = svd(A, full_matrices=False)
+    print('type(A): ', type(A))
+    print('A.shape: ', A.shape)
+    print('A.dtype: ', A.dtype)
+    print('A: ', A)
+    print('U: ', U)
+    print('S: ', S)
+    print('Vt: ', Vt)
+
+type(A):  <class 'numpy.ndarray'>
+A.shape:  (2, 3)
+A.dtype:  float64
+A:  [[ 2. -2.  1.]
+ [ 5.  1.  4.]]
+U:  [[-0.30924417 -0.95098267]
+ [-0.95098267  0.30924417]]
+S:  [ 6.77511666  2.25782954]
+Vt:  [[-0.79310837 -0.04907581 -0.60710023]
+ [-0.15756038  0.97935184  0.12666767]]
+```
