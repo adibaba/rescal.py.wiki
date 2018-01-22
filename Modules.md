@@ -80,6 +80,7 @@ Shat:  [  9.  15.  21.  15.  25.  35.  21.  35.  49.]
     print('tmpA.shape: ', tmpA.shape)
     print('tmpA.dtype: ', tmpA.dtype)
     print('tmpA: ', tmpA)
+    print('rank: ', rank)
     tmpB = tmpA.reshape(rank, rank)
     print('type(tmpB): ', type(tmpB))
     print('tmpB.shape: ', tmpB.shape)
@@ -92,6 +93,7 @@ tmpA.shape:  (10000,)
 tmpA.dtype:  float64
 tmpA:  [ 0.09090909  0.09090909  0.09090909 ...,  0.09090909  0.09090909
   0.09090909]
+rank:  100
 type(tmpB):  <class 'numpy.ndarray'>
 tmpB.shape:  (100, 100)
 tmpB.dtype:  float64
